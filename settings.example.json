@@ -1,0 +1,35 @@
+{
+  "_help": "Shob setting ekhane. Campaign gula campaigns.json e. Ei duita chara onno config edit korte hobe na.",
+  "youtube_channel_id": "YOUR_YOUTUBE_CHANNEL_ID",
+  "youtube_handle": "YOUR_YOUTUBE_HANDLE",
+  "instagram": "YOUR_INSTAGRAM",
+  "meta_asset_id": "YOUR_META_ASSET_ID",
+  "meta_page_name": "YOUR_META_PAGE_NAME",
+  "meta_business_id": "YOUR_META_BUSINESS_ID",
+  "post_hours_bd": [
+    19,
+    11
+  ],
+  "campaign_hours_bd": [
+    19,
+    23
+  ],
+  "general_start_after_minutes": 30,
+  "campaign_gap_minutes": 30,
+  "general_gap_minutes": 10,
+  "meta_enabled": true,
+  "instagram_enabled": true,
+  "meta_all": true,
+  "meta_per_2h": 12,
+  "meta_max_per_run": 12,
+  "clip_len": 16,
+  "clip_lang": "en",
+  "ai_model": "llama-3.1-8b",
+  "window_minutes": 20,
+  "run_sizes": {
+    "30 min": 2,
+    "60 min": 4
+  },
+  "general_per_round": 12,
+  "general_window_minutes": 20
+}

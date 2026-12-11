@@ -1,0 +1,12 @@
+{
+  "_help": "Add the clipping campaigns you joined. 'off': true = disabled.",
+  "campaigns": [
+    {
+      "name": "Example Streamer Campaign",
+      "url": "https://example.com/campaign-link",
+      "keywords": ["streamername"],
+      "pays": ["youtube", "instagram", "tiktok"],
+      "rules": "facecam visible, overlay, channel link in caption"
+    }
+  ]
+}
